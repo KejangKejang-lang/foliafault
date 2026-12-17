@@ -1,0 +1,5 @@
+format:
+  # tiap sufiks naik 1.000 kali: K=1e3, M=1e6, B=1e9, T=1e12, dan seterusnya
+  suffixes: [K, M, B, T, Qi, Sx, Sp, Oc, No, Dc]
+  # jumlah desimal maksimal (dibulatkan ke bawah, nol di belakang dibuang)
+  decimals: 2

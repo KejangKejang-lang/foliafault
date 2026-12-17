@@ -1,0 +1,7 @@
+name: FoliaFault
+version: '${version}'
+main: me.foliafault.FoliaFault
+api-version: '1.21'
+folia-supported: true
+depend: [PlaceholderAPI]
+softdepend: [Vault, VaultUnlocked]
